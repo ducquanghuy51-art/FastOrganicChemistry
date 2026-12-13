@@ -1,0 +1,6 @@
+{
+  "name": "FastOrganicChemistry & JSAtlas",
+  "description": "Pure functional TypeScript organic chemistry computation library with SceneIR visualization and interactive JSAtlas API explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

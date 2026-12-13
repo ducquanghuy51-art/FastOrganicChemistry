@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "types": ["vite/client", "node"],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": ["./*"],
+      "fastorganicchemistry": ["./src/packages/fastorganicchemistry/index.ts"],
+      "fastorganicchemistry/ir": ["./src/packages/fastorganicchemistry/ir/index.ts"],
+      "fastorganicchemistry/svg": ["./src/packages/fastorganicchemistry/drivers/svg/index.ts"],
+      "fastorganicchemistry/canvas": ["./src/packages/fastorganicchemistry/drivers/canvas/index.ts"],
+      "fastorganicchemistry/themes": ["./src/packages/fastorganicchemistry/themes/index.ts"],
+      "fastorganicchemistry/errors": ["./src/packages/fastorganicchemistry/errors/index.ts"],
+      "fastorganicchemistry/serialization": ["./src/packages/fastorganicchemistry/serialization/index.ts"],
+      "fastorganicchemistry/types": ["./src/packages/fastorganicchemistry/types/index.ts"]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "exclude": ["dist"]
+}
